@@ -1,0 +1,28 @@
+/* ─── Custom Keyframe Animations ──────────────────────────────────────────── */
+/* Import this in globals.css if you need extra animations beyond Framer Motion */
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+@keyframes slide-in-left {
+  from { opacity: 0; transform: translateX(-24px); }
+  to   { opacity: 1; transform: translateX(0);      }
+}
+
+@keyframes pulse-brand {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+/* Utility classes for CSS-only animations (use when Framer Motion is overkill) */
+.animate-fade-in       { animation: fade-in    0.5s ease both; }
+.animate-slide-up      { animation: slide-up   0.5s ease both; }
+.animate-slide-in-left { animation: slide-in-left 0.5s ease both; }
+.animate-pulse-brand   { animation: pulse-brand 2s ease infinite; }
